@@ -28,3 +28,85 @@ I enjoy designing and developing applications that solve real-world problems, co
 ### Current Focus
 
 Currently developing **SmartReach AI**, an intelligent job outreach automation platform that combines AI, lead discovery, resume matching, and personalized outreach workflows.
+
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,python,java,php" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### AI & Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+</p>
+
+### Tools & Development Environment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+</p>
+
+🛠️ Technical Skills
+
+Programming Languages
+
+<p>   <img src="https://skillicons.dev/icons?i=javascript,python,java,php" /> </p>
+
+Frontend Development
+
+<p>   <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" /> </p>
+
+Backend Development
+
+<p>   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" /> </p>
+
+Databases
+
+<p>   <img src="https://skillicons.dev/icons?i=mongodb,mysql" /> </p>
+
+AI & Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+</p>
+
+Tools & Development Environment
+
+<p>   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" /> </p>
+
+AI Frameworks & Technologies
+
+LangChain
+
+LangGraph
+
+Generative AI
+
+Large Language Models (LLMs)
+
+Scikit-learn
+
+Pandas & NumPy
+
+XGBoost
+
+REST API Development
+
