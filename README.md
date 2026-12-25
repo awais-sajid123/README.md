@@ -92,7 +92,7 @@ Tools & Development Environment
 
 <p>   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" /> </p>
 
-AI Frameworks & Technologies
+### AI Frameworks & Technologies
 
 LangChain
 
@@ -109,4 +109,29 @@ Pandas & NumPy
 XGBoost
 
 REST API Development
+
+
+---
+
+## 💼 Experience & Professional Development
+
+- 🎓 **Software Engineering Student** — COMSATS University Islamabad, Lahore Campus
+  - Building practical experience through academic projects and software development.
+  - Applying software engineering principles, problem-solving, and testing practices.
+
+- 🚀 **Final Year Project — SmartReach AI**
+  - Developing an AI-powered job outreach automation platform.
+  - Working with full-stack development, Generative AI, machine learning, and workflow automation.
+
+- 🤖 **Machine Learning Projects**
+  - Practicing data preprocessing, exploratory data analysis, model training, and evaluation.
+  - Exploring classification models, ensemble learning, and predictive analytics.
+
+### Areas of Professional Interest
+
+- Full-Stack Software Development
+- AI Engineering & Automation
+- Machine Learning Applications
+- Backend Development & API Design
+
 
