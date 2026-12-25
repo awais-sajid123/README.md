@@ -7,3 +7,24 @@ I'm a final-year Software Engineering student at COMSATS University Islamabad, L
 I enjoy turning ideas into practical software products using modern web technologies, Python, and Artificial Intelligence.
 
 📍 Lahore, Pakistan
+
+
+---
+
+## 👨‍💻 About Me
+
+I'm a final-year Software Engineering student at **COMSATS University Islamabad, Lahore Campus**, with a strong interest in full-stack development, artificial intelligence, and software automation.
+
+I enjoy designing and developing applications that solve real-world problems, combining modern web technologies with intelligent AI-powered features.
+
+### What I Work On
+
+- 🌐 **Full-Stack Development:** Building web applications using React.js, Node.js, Express.js, and MongoDB.
+- 🤖 **Artificial Intelligence:** Exploring Generative AI, Large Language Models (LLMs), and AI-powered applications.
+- ⚙️ **Automation:** Developing intelligent workflows and automation systems to simplify repetitive tasks.
+- 📊 **Machine Learning:** Working with data analysis, predictive modeling, and machine learning algorithms.
+- 🧩 **Software Engineering:** Applying software design principles, API development, testing, and problem-solving.
+
+### Current Focus
+
+Currently developing **SmartReach AI**, an intelligent job outreach automation platform that combines AI, lead discovery, resume matching, and personalized outreach workflows.
